@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Registration | Niyukti</title><link rel="stylesheet" href="/static/css/portal.css"></head>
+<body><nav><h2><a href="/">NIYUKTI</a></h2><div><a href="/">Home</a><a href="/student">Student Portal</a><a href="/tp">T&amp;P Portal</a></div></nav>
+<main><div class="form-container"><h2>Student Registration</h2><p>Enter your details to register on Niyukti.</p>
+<form id="registration-form">
+<label>Full Name</label><input type="text" name="name" placeholder="Enter your name" required>
+<label>Enrollment Number</label><input type="text" name="enrollment" placeholder="Enter enrollment number" required>
+<label>Branch</label><select name="branch" required><option value="">Select Branch</option><option value="CSE">Computer Science Engineering</option><option value="IT">Information Technology</option><option value="ECE">Electronics and Communication</option><option value="EE">Electrical Engineering</option><option value="ME">Mechanical Engineering</option><option value="CE">Civil Engineering</option><option value="Other">Other</option></select>
+<label>College</label><input type="text" name="college" placeholder="Enter college name" required>
+<label>Course</label><input type="text" name="course" placeholder="e.g. B.Tech" required>
+<label>Graduation Year</label><select name="graduation_year" id="graduation-year" required><option value="">Select graduation year</option></select>
+<label>CGPA</label><input type="number" name="cgpa" step="0.01" min="0" max="10" placeholder="Enter CGPA" required>
+<label>Number of Backlogs</label><input type="number" name="backlogs" min="0" max="50" step="1" value="0" required>
+<div id="form-message" class="form-message" role="status"></div><button type="submit" id="register-btn" class="btn">Continue</button>
+</form></div></main><footer><p>NIYUKTI | Placement Management Platform</p></footer>
+<script src="/static/js/registration.js"></script></body></html>
